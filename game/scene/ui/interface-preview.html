@@ -1,0 +1,39 @@
+<link rel="stylesheet" href="scene/ui/stylesheets/interface-preview.css">
+<main class="interface-preview" id="interface-preview">
+  <header class="preview-header">
+    <div class="preview-brand" aria-label="Lilypad interface preview">
+      <span class="brand-mark" aria-hidden="true">L</span>
+      <span><strong>LILYPAD</strong><small>Інтерфейсний огляд</small></span>
+    </div>
+    <p class="preview-count" id="preview-count" aria-live="polite"></p>
+  </header>
+
+  <div class="preview-progress" aria-hidden="true">
+    <span id="preview-progress-fill"></span>
+  </div>
+
+  <div class="preview-layout">
+    <nav class="preview-steps" id="preview-steps" aria-label="Екрани гри"></nav>
+
+    <section class="preview-panel" aria-labelledby="preview-title" aria-live="polite">
+      <div class="preview-copy">
+        <p class="preview-kicker" id="preview-kicker"></p>
+        <h1 id="preview-title" tabindex="-1"></h1>
+        <p class="preview-description" id="preview-description"></p>
+        <div class="preview-stage" id="preview-stage"></div>
+        <aside class="maps-notice" id="maps-notice" role="note" hidden>
+          <span class="notice-icon" aria-hidden="true">!</span>
+          <p><strong>Оригінальний рівень не запускається.</strong> У Unity-репозиторії немає папки <code>Maps</code>, з якої гра читає плейлист і дані пісні. Цей режим показує лише інтерфейс.</p>
+        </aside>
+      </div>
+
+      <footer class="preview-controls">
+        <button class="preview-button preview-button--quiet" id="preview-back" type="button">Назад</button>
+        <button class="preview-button preview-button--primary" id="preview-next" type="button">Далі</button>
+        <button class="preview-button preview-button--disabled" id="preview-launch" type="button" disabled title="Потрібна папка Maps">Рівень недоступний</button>
+      </footer>
+    </section>
+  </div>
+
+  <p class="preview-footnote">Огляд переходів Unity: титул → підключення → вибір карти → тренер → HUD → підсумок.</p>
+</main>

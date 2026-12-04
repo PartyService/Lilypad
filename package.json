@@ -4,6 +4,7 @@
   "main": "game/game.js",
   "scripts": {
     "start": "electron .",
+    "start:game": "electron . --game",
     "build": "electron-packager . just-dance-fanmade --overwrite --asar=true --platform=win32 --arch=ia32 --out=./compiled"
   },
   "keywords": [],

@@ -16,6 +16,11 @@ To get started with Lilypad, follow the steps below:
 
 Please note that since Lilypad is still a work in progress, there might be some incomplete or missing features. Development is ongoing, and updates will be made to improve the overall functionality of the application.
 
+### Interface preview
+`npm start` opens a local, data-free walkthrough of the connection, map selection, coach selection, game HUD, and recap screens. It does not fetch songs or pretend to play a level. Use `npm run start:game` to open the existing Lilypad game flow.
+
+The separate Unity project does not include its `Maps` data folder. Its map selector reads `Maps/playlists.json` and song assets from that folder, so an original Unity level cannot start until the required map data is supplied.
+
 ## Save data
 For Temporary
 Save data are depend what drives you save this repository, if you save it on F: then it's located on F:/LilypadData. you need to make the folder manually, you can place your .json and video (currently only mp4) into LilypadData -> assets -> maps (make a folder with cdn name), then you can modify base.html to change the songs

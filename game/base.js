@@ -137,7 +137,12 @@ gfunc.getFileText = (url) => {
 
 window.addEventListener("resize", adjustGameDimensions);
 adjustGameDimensions()
-loadAnotherHTML('scene/ui/bootscreen.html', 'scene/act/bootscreen.js')
+const launchMode = new URLSearchParams(window.location.search).get('mode');
+if (launchMode === 'preview') {
+  loadAnotherHTML('scene/ui/interface-preview.html', 'scene/act/interface-preview.js');
+} else {
+  loadAnotherHTML('scene/ui/bootscreen.html', 'scene/act/bootscreen.js');
+}
 
 
 class GradientAnimation {

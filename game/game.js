@@ -16,6 +16,7 @@ function createWindow() {
       backgroundThrottling: false,
     }
   });
+  const launchMode = process.argv.includes('--game') ? 'game' : 'preview';
    /*const emptyMenu = Menu.buildFromTemplate([]);
    mainWindow.setMenu(emptyMenu);*/
 
@@ -30,7 +31,8 @@ function createWindow() {
     url.format({
       pathname: path.join(__dirname, 'base.html'),
       protocol: 'file:',
-      slashes: true
+      slashes: true,
+      query: { mode: launchMode }
     })
   );
 
